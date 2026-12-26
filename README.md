@@ -1,6 +1,6 @@
 # Flow Extractor V0.1
 
-**CAQJ · General Public License v3.0.**
+**General Public License v3.0.**
 
 Aplicación en español para extraer **curvas, patrones y controles** de modelos WaterGEMS y exportarlos a EPANET 2.2, CSV y JSON. La pantalla inicial muestra los tres extractores y el resumen del modelo montado.
 
