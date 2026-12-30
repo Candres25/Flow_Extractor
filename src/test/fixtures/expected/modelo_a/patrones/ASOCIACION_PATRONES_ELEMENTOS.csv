@@ -1,0 +1,47 @@
+﻿pattern_id;epanet_pattern_id;pattern_label;category;element_id;element_label;element_type;element_type_name;relationship;reference_table;reference_field;alternative_id
+1001;Residencial;Residencial;0;101;J-1;55;Nodo de demanda dependiente de presión;Demanda;IdahoDemandNode_Demand_DemandCollection;DemandCollection_DemandPattern;8
+1001;Residencial;Residencial;0;102;J-2;55;Nodo de demanda dependiente de presión;Demanda;IdahoDemandNode_Demand_DemandCollection;DemandCollection_DemandPattern;8
+1002;Comercial_Centro;Comercial Centro;0;103;J-3;55;Nodo de demanda dependiente de presión;Demanda;IdahoDemandNode_Demand_DemandCollection;DemandCollection_DemandPattern;8
+1001;Residencial;Residencial;0;104;J-4;55;Nodo de demanda dependiente de presión;Demanda;IdahoDemandNode_Demand_DemandCollection;DemandCollection_DemandPattern;8
+1001;Residencial;Residencial;0;105;J-5;55;Nodo de demanda dependiente de presión;Demanda;IdahoDemandNode_Demand_DemandCollection;DemandCollection_DemandPattern;8
+1002;Comercial_Centro;Comercial Centro;0;106;J-6;55;Nodo de demanda dependiente de presión;Demanda;IdahoDemandNode_Demand_DemandCollection;DemandCollection_DemandPattern;8
+1001;Residencial;Residencial;0;107;J-7;55;Nodo de demanda dependiente de presión;Demanda;IdahoDemandNode_Demand_DemandCollection;DemandCollection_DemandPattern;8
+1001;Residencial;Residencial;0;108;J-8;55;Nodo de demanda dependiente de presión;Demanda;IdahoDemandNode_Demand_DemandCollection;DemandCollection_DemandPattern;8
+1002;Comercial_Centro;Comercial Centro;0;109;J-9;55;Nodo de demanda dependiente de presión;Demanda;IdahoDemandNode_Demand_DemandCollection;DemandCollection_DemandPattern;8
+1001;Residencial;Residencial;0;110;J-10;55;Nodo de demanda dependiente de presión;Demanda;IdahoDemandNode_Demand_DemandCollection;DemandCollection_DemandPattern;8
+1001;Residencial;Residencial;0;111;J-11;55;Nodo de demanda dependiente de presión;Demanda;IdahoDemandNode_Demand_DemandCollection;DemandCollection_DemandPattern;8
+1002;Comercial_Centro;Comercial Centro;0;112;J-12;55;Nodo de demanda dependiente de presión;Demanda;IdahoDemandNode_Demand_DemandCollection;DemandCollection_DemandPattern;8
+1001;Residencial;Residencial;0;113;J-13;55;Nodo de demanda dependiente de presión;Demanda;IdahoDemandNode_Demand_DemandCollection;DemandCollection_DemandPattern;8
+1001;Residencial;Residencial;0;114;J-14;55;Nodo de demanda dependiente de presión;Demanda;IdahoDemandNode_Demand_DemandCollection;DemandCollection_DemandPattern;8
+1002;Comercial_Centro;Comercial Centro;0;115;J-15;55;Nodo de demanda dependiente de presión;Demanda;IdahoDemandNode_Demand_DemandCollection;DemandCollection_DemandPattern;8
+1001;Residencial;Residencial;0;116;J-16;55;Nodo de demanda dependiente de presión;Demanda;IdahoDemandNode_Demand_DemandCollection;DemandCollection_DemandPattern;8
+1001;Residencial;Residencial;0;117;J-17;55;Nodo de demanda dependiente de presión;Demanda;IdahoDemandNode_Demand_DemandCollection;DemandCollection_DemandPattern;8
+1002;Comercial_Centro;Comercial Centro;0;118;J-18;55;Nodo de demanda dependiente de presión;Demanda;IdahoDemandNode_Demand_DemandCollection;DemandCollection_DemandPattern;8
+1001;Residencial;Residencial;0;119;J-19;55;Nodo de demanda dependiente de presión;Demanda;IdahoDemandNode_Demand_DemandCollection;DemandCollection_DemandPattern;8
+1001;Residencial;Residencial;0;120;J-20;55;Nodo de demanda dependiente de presión;Demanda;IdahoDemandNode_Demand_DemandCollection;DemandCollection_DemandPattern;8
+1002;Comercial_Centro;Comercial Centro;0;121;J-21;55;Nodo de demanda dependiente de presión;Demanda;IdahoDemandNode_Demand_DemandCollection;DemandCollection_DemandPattern;8
+1001;Residencial;Residencial;0;122;J-22;55;Nodo de demanda dependiente de presión;Demanda;IdahoDemandNode_Demand_DemandCollection;DemandCollection_DemandPattern;8
+1001;Residencial;Residencial;0;123;J-23;55;Nodo de demanda dependiente de presión;Demanda;IdahoDemandNode_Demand_DemandCollection;DemandCollection_DemandPattern;8
+1002;Comercial_Centro;Comercial Centro;0;124;J-24;55;Nodo de demanda dependiente de presión;Demanda;IdahoDemandNode_Demand_DemandCollection;DemandCollection_DemandPattern;8
+1001;Residencial;Residencial;0;125;J-25;55;Nodo de demanda dependiente de presión;Demanda;IdahoDemandNode_Demand_DemandCollection;DemandCollection_DemandPattern;8
+1001;Residencial;Residencial;0;126;J-26;55;Nodo de demanda dependiente de presión;Demanda;IdahoDemandNode_Demand_DemandCollection;DemandCollection_DemandPattern;8
+1002;Comercial_Centro;Comercial Centro;0;127;J-27;55;Nodo de demanda dependiente de presión;Demanda;IdahoDemandNode_Demand_DemandCollection;DemandCollection_DemandPattern;8
+1001;Residencial;Residencial;0;128;J-28;55;Nodo de demanda dependiente de presión;Demanda;IdahoDemandNode_Demand_DemandCollection;DemandCollection_DemandPattern;8
+1001;Residencial;Residencial;0;129;J-29;55;Nodo de demanda dependiente de presión;Demanda;IdahoDemandNode_Demand_DemandCollection;DemandCollection_DemandPattern;8
+1002;Comercial_Centro;Comercial Centro;0;130;J-30;55;Nodo de demanda dependiente de presión;Demanda;IdahoDemandNode_Demand_DemandCollection;DemandCollection_DemandPattern;8
+1001;Residencial;Residencial;0;131;J-31;55;Nodo de demanda dependiente de presión;Demanda;IdahoDemandNode_Demand_DemandCollection;DemandCollection_DemandPattern;8
+1001;Residencial;Residencial;0;132;J-32;55;Nodo de demanda dependiente de presión;Demanda;IdahoDemandNode_Demand_DemandCollection;DemandCollection_DemandPattern;8
+1002;Comercial_Centro;Comercial Centro;0;133;J-33;55;Nodo de demanda dependiente de presión;Demanda;IdahoDemandNode_Demand_DemandCollection;DemandCollection_DemandPattern;8
+1001;Residencial;Residencial;0;134;J-34;55;Nodo de demanda dependiente de presión;Demanda;IdahoDemandNode_Demand_DemandCollection;DemandCollection_DemandPattern;8
+1001;Residencial;Residencial;0;135;J-35;55;Nodo de demanda dependiente de presión;Demanda;IdahoDemandNode_Demand_DemandCollection;DemandCollection_DemandPattern;8
+1002;Comercial_Centro;Comercial Centro;0;136;J-36;55;Nodo de demanda dependiente de presión;Demanda;IdahoDemandNode_Demand_DemandCollection;DemandCollection_DemandPattern;8
+1001;Residencial;Residencial;0;137;J-37;55;Nodo de demanda dependiente de presión;Demanda;IdahoDemandNode_Demand_DemandCollection;DemandCollection_DemandPattern;8
+1001;Residencial;Residencial;0;138;J-38;55;Nodo de demanda dependiente de presión;Demanda;IdahoDemandNode_Demand_DemandCollection;DemandCollection_DemandPattern;8
+1002;Comercial_Centro;Comercial Centro;0;139;J-39;55;Nodo de demanda dependiente de presión;Demanda;IdahoDemandNode_Demand_DemandCollection;DemandCollection_DemandPattern;8
+1001;Residencial;Residencial;0;140;J-40;55;Nodo de demanda dependiente de presión;Demanda;IdahoDemandNode_Demand_DemandCollection;DemandCollection_DemandPattern;8
+1003;Residencial_2;Residencial;0;8888;ID_8888;;Tipo no identificado;Demanda;IdahoDemandNode_Demand_DemandCollection;DemandCollection_DemandPattern;9
+1005;Velocidad_VSP;Velocidad VSP;3;302;PMP 2 Estación Elevadora Principal Sector Norte;68;Bomba;Velocidad variable de bomba;StandardPump_Physical_VSPType_PatternBasedType;PatternBasedType_Pattern;12
+1004;Nivel_Embalse;Nivel Embalse;2;202;Embalse Norte;56;Reservorio;Nivel hidráulico de reservorio;IdahoReservoir_Physical_Data;Physical_HglPattern;12
+1006;Ajuste_PRV;Ajuste PRV;7;501;TCV-1;61;Válvula;Ajuste de válvula TCV;TCV_Physical_Data;Physical_SettingPattern;12
+1007;Cierre_TCV;Cierre TCV;8;501;TCV-1;61;Válvula;Cierre relativo TCV;TCV_Physical_Data;Physical_RelativeClosurePattern;12
+1002;Comercial_Centro;Comercial Centro;0;1500;ID_1500;;Tipo no identificado;Consumo energético;PowerMeter_NonEnergyElementsCollection;NonEnergyElementsCollection_EnergyPattern;

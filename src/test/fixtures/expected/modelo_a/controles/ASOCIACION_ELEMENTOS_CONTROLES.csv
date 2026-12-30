@@ -1,0 +1,17 @@
+﻿control_id;control_role;element_id;element_label;element_type;element_type_name;action_id;condition_id
+3001;ACCION;301;PMP-1;68;Bomba;3201;
+3002;ACCION;302;PMP 2 Estación Elevadora Principal Sector Norte;68;Bomba;3202;
+3003;ACCION;405;P-5;69;Tubería;3203;
+3004;ACCION;301;PMP-1;68;Bomba;3201;
+3005;ACCION;302;PMP 2 Estación Elevadora Principal Sector Norte;68;Bomba;3202;
+3005;CONDICION;601;T-1;52;Elemento de red;;3105
+3005;ACCION ELSE;301;PMP-1;68;Bomba;3201;
+3006;ACCION;501;TCV-1;61;Válvula;3204;
+3007;ACCION;301;PMP-1;68;Bomba;3201;
+3007;ACCION;405;P-5;69;Tubería;3203;
+3007;CONDICION;601;T-1;52;Elemento de red;;3105
+3008;ACCION;501;TCV-1;61;Válvula;3204;
+3009;ACCION;502;Válvula Ñandú #2;61;Válvula;3205;
+3010;ACCION;303;PMP-1;68;Bomba;3206;
+3011;ACCION;701;FCV-9;64;Elemento de red;3207;
+3012;ACCION;303;PMP-1;68;Bomba;3209;

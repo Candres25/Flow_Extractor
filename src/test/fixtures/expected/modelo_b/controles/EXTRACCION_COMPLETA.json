@@ -1,0 +1,16 @@
+{
+  "version": "1.0.0",
+  "source_file": "modelo_b.wtg.sqlite",
+  "summary": {
+    "model": "modelo_b.wtg.sqlite",
+    "file_size": 32768,
+    "controls": 0,
+    "associations": 0,
+    "unique_elements": 0,
+    "convertible": 0,
+    "not_converted": 0,
+    "tables": 7
+  },
+  "controls": [],
+  "associations": []
+}

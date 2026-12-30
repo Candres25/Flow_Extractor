@@ -1,0 +1,81 @@
+﻿pattern_id;pattern_label;category;category_name;format;series_type;series_label;time_seconds;time_hours;value;source_table
+1001;Residencial;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;3600;1;0.62;IdahoPattern_PatternCurve
+1001;Residencial;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;7200;2;0.55;IdahoPattern_PatternCurve
+1001;Residencial;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;10800;3;0.5;IdahoPattern_PatternCurve
+1001;Residencial;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;14400;4;0.52;IdahoPattern_PatternCurve
+1001;Residencial;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;18000;5;0.68;IdahoPattern_PatternCurve
+1001;Residencial;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;21600;6;0.95;IdahoPattern_PatternCurve
+1001;Residencial;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;25200;7;1.31;IdahoPattern_PatternCurve
+1001;Residencial;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;28800;8;1.48;IdahoPattern_PatternCurve
+1001;Residencial;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;32400;9;1.36;IdahoPattern_PatternCurve
+1001;Residencial;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;36000;10;1.22;IdahoPattern_PatternCurve
+1001;Residencial;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;39600;11;1.15;IdahoPattern_PatternCurve
+1001;Residencial;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;43200;12;1.1;IdahoPattern_PatternCurve
+1001;Residencial;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;46800;13;1.18;IdahoPattern_PatternCurve
+1001;Residencial;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;50400;14;1.12;IdahoPattern_PatternCurve
+1001;Residencial;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;54000;15;1.05;IdahoPattern_PatternCurve
+1001;Residencial;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;57600;16;1;IdahoPattern_PatternCurve
+1001;Residencial;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;61200;17;1.08;IdahoPattern_PatternCurve
+1001;Residencial;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;64800;18;1.25;IdahoPattern_PatternCurve
+1001;Residencial;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;68400;19;1.42;IdahoPattern_PatternCurve
+1001;Residencial;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;72000;20;1.33;IdahoPattern_PatternCurve
+1001;Residencial;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;75600;21;1.12;IdahoPattern_PatternCurve
+1001;Residencial;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;79200;22;0.94;IdahoPattern_PatternCurve
+1001;Residencial;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;82800;23;0.8;IdahoPattern_PatternCurve
+1001;Residencial;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;86400;24;0.7;IdahoPattern_PatternCurve
+1002;Comercial Centro;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;3600;1;0.8125;IdahoPattern_PatternCurve
+1002;Comercial Centro;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;7200;2;0.9375;IdahoPattern_PatternCurve
+1002;Comercial Centro;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;10800;3;1.0625;IdahoPattern_PatternCurve
+1002;Comercial Centro;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;14400;4;1.1875;IdahoPattern_PatternCurve
+1002;Comercial Centro;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;18000;5;0.8125;IdahoPattern_PatternCurve
+1002;Comercial Centro;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;21600;6;0.9375;IdahoPattern_PatternCurve
+1002;Comercial Centro;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;25200;7;1.0625;IdahoPattern_PatternCurve
+1002;Comercial Centro;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;28800;8;1.1875;IdahoPattern_PatternCurve
+1002;Comercial Centro;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;32400;9;0.8125;IdahoPattern_PatternCurve
+1002;Comercial Centro;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;36000;10;0.9375;IdahoPattern_PatternCurve
+1002;Comercial Centro;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;39600;11;1.0625;IdahoPattern_PatternCurve
+1002;Comercial Centro;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;43200;12;1.1875;IdahoPattern_PatternCurve
+1002;Comercial Centro;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;46800;13;0.8125;IdahoPattern_PatternCurve
+1002;Comercial Centro;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;50400;14;0.9375;IdahoPattern_PatternCurve
+1002;Comercial Centro;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;54000;15;1.0625;IdahoPattern_PatternCurve
+1002;Comercial Centro;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;57600;16;1.1875;IdahoPattern_PatternCurve
+1002;Comercial Centro;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;61200;17;0.8125;IdahoPattern_PatternCurve
+1002;Comercial Centro;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;64800;18;0.9375;IdahoPattern_PatternCurve
+1002;Comercial Centro;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;68400;19;1.0625;IdahoPattern_PatternCurve
+1002;Comercial Centro;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;72000;20;1.1875;IdahoPattern_PatternCurve
+1002;Comercial Centro;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;75600;21;0.8125;IdahoPattern_PatternCurve
+1002;Comercial Centro;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;79200;22;0.9375;IdahoPattern_PatternCurve
+1002;Comercial Centro;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;82800;23;1.0625;IdahoPattern_PatternCurve
+1002;Comercial Centro;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;86400;24;1;IdahoPattern_PatternCurve
+1003;Residencial;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;0;0;0.8;IdahoPattern_PatternCurve
+1003;Residencial;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;3600;1;0.8333333333;IdahoPattern_PatternCurve
+1003;Residencial;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;7200;2;0.8666666666;IdahoPattern_PatternCurve
+1003;Residencial;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;10800;3;0.8999999999;IdahoPattern_PatternCurve
+1003;Residencial;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;14400;4;0.9333333332;IdahoPattern_PatternCurve
+1003;Residencial;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;18000;5;0.9666666665;IdahoPattern_PatternCurve
+1003;Residencial;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;21600;6;0.9999999998;IdahoPattern_PatternCurve
+1003;Residencial;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;25200;7;1.0333333331;IdahoPattern_PatternCurve
+1003;Residencial;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;28800;8;1.0666666664;IdahoPattern_PatternCurve
+1003;Residencial;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;32400;9;1.0999999997;IdahoPattern_PatternCurve
+1003;Residencial;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;36000;10;1.133333333;IdahoPattern_PatternCurve
+1003;Residencial;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;39600;11;1.1666666663;IdahoPattern_PatternCurve
+1004;Nivel Embalse;2;Patrón de nivel hidráulico de reservorio;0;multiplicador;Multiplicador;3600;1;1;IdahoPattern_PatternCurve
+1004;Nivel Embalse;2;Patrón de nivel hidráulico de reservorio;0;multiplicador;Multiplicador;7200;2;0.99;IdahoPattern_PatternCurve
+1004;Nivel Embalse;2;Patrón de nivel hidráulico de reservorio;0;multiplicador;Multiplicador;10800;3;0.98;IdahoPattern_PatternCurve
+1004;Nivel Embalse;2;Patrón de nivel hidráulico de reservorio;0;multiplicador;Multiplicador;14400;4;0.97;IdahoPattern_PatternCurve
+1004;Nivel Embalse;2;Patrón de nivel hidráulico de reservorio;0;multiplicador;Multiplicador;18000;5;0.96;IdahoPattern_PatternCurve
+1004;Nivel Embalse;2;Patrón de nivel hidráulico de reservorio;0;multiplicador;Multiplicador;21600;6;0.95;IdahoPattern_PatternCurve
+1005;Velocidad VSP;3;Patrón de velocidad de bomba;0;multiplicador;Multiplicador;3600;1;0.9;IdahoPattern_PatternCurve
+1005;Velocidad VSP;3;Patrón de velocidad de bomba;0;multiplicador;Multiplicador;7200;2;1;IdahoPattern_PatternCurve
+1005;Velocidad VSP;3;Patrón de velocidad de bomba;0;multiplicador;Multiplicador;10800;3;0.95;IdahoPattern_PatternCurve
+1006;Ajuste PRV;7;Patrón de ajuste de válvula de presión;0;multiplicador;Multiplicador;3600;1;1.2;IdahoPattern_PatternCurve
+1007;Cierre TCV;8;Curva de cierre relativo de válvula;0;cierre_relativo;Cierre relativo;60;0.0166666667;0.25;IdahoPattern_ValveRelativeClosureCurve
+1007;Cierre TCV;8;Curva de cierre relativo de válvula;0;cierre_relativo;Cierre relativo;120;0.0333333333;0.5;IdahoPattern_ValveRelativeClosureCurve
+1007;Cierre TCV;8;Curva de cierre relativo de válvula;0;cierre_relativo;Cierre relativo;180;0.05;1;IdahoPattern_ValveRelativeClosureCurve
+1008;Irregular;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;3600;1;1.1;IdahoPattern_PatternCurve
+1008;Irregular;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;9000;2.5;1.2;IdahoPattern_PatternCurve
+1008;Irregular;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;10800;3;0.9;IdahoPattern_PatternCurve
+1010;PATTERN_1010;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;3600;1;1.5;IdahoPattern_PatternCurve
+1010;PATTERN_1010;0;Patrón de demanda/multiplicador;0;multiplicador;Multiplicador;7200;2;0.5;IdahoPattern_PatternCurve
+1011;Patrón con espacios y símbolos (%) muy largo para EPANET 2.2;5;Categoría 5;0;multiplicador;Multiplicador;3600;1;2;IdahoPattern_PatternCurve
+1011;Patrón con espacios y símbolos (%) muy largo para EPANET 2.2;5;Categoría 5;0;multiplicador;Multiplicador;7200;2;0.0000001;IdahoPattern_PatternCurve

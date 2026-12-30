@@ -1,0 +1,5 @@
+﻿WATERGEMS CONTROL EXTRACTOR 1.0.0
+Modelo: modelo_b.wtg.sqlite
+Controles extraídos: 0
+================================================================================================
+

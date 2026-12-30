@@ -1,0 +1,46 @@
+﻿; CONTROLES EXTRAIDOS DE WATERGEMS PARA EPANET 2.2
+; Modelo: modelo_a.wtg.sqlite
+; Solo se incluyen conversiones automáticas inequívocas.
+; Compruebe que todos los IDs del bloque existen en la red de destino.
+
+[CONTROLS]
+; WaterGEMS Control ID 3001: IF Clock time = 6:00 AM THEN PMP-1 Pump Status = On
+LINK PMP-1 OPEN AT CLOCKTIME 6:00 AM
+; WaterGEMS Control ID 3002: IF Clock time = 10:30 PM THEN PMP 2 Pump Status = Off
+LINK PMP_2_Estaci_n_Elevadora_Princi CLOSED AT CLOCKTIME 10:30 PM
+; WaterGEMS Control ID 3003: IF Time from start = 2.5 hours THEN P-5 Pipe Status = Closed
+LINK P-5 CLOSED AT TIME 2.5
+; WaterGEMS Control ID 3008: IF Time from start = 24 hours THEN TCV-1 Closed
+LINK TCV-1 CLOSED AT TIME 24
+; WaterGEMS Control ID 3010: IF Clock THEN speed 0.85
+LINK PMP-1_2 0.85 AT CLOCKTIME 6:00 AM
+; WaterGEMS Control ID 3012: IF 24h THEN PMP-1 dup On
+LINK PMP-1_2 OPEN AT TIME 24
+
+; CONTROLES NO CONVERTIDOS AUTOMÁTICAMENTE
+; ID 3004: IF Time from start >= 12 hours THEN PMP-1 On
+; Motivo: El comparador no es igualdad (=); no se fuerza una equivalencia en [CONTROLS].
+; ID 3005: IF T-1 Hydraulic Grade < 12.5 m THEN PMP 2 Off
+; Motivo: El comparador no es igualdad (=); no se fuerza una equivalencia en [CONTROLS].
+; ID 3006: IF System demand > 100 L/s THEN TCV-1 · TCV Status = CLOSED
+; Motivo: El comparador no es igualdad (=); no se fuerza una equivalencia en [CONTROLS].
+; ID 3007: IF T-1 Hydraulic Grade < 12.5 m AND Hora reloj = 6:00 AM THEN PMP-1 · Pump Status = ON + P-5 · Pipe Status = CLOSED
+; Motivo: Condición compuesta/no simple; requiere revisión para [RULES].
+; ID 3009: IF Tiempo desde inicio = 2.5 h THEN Válvula Ñandú #2 · TCV Status = INACTIVE
+; Motivo: WaterGEMS indica INACTIVE; no se equipara automáticamente con OPEN/ACTIVE en EPANET.
+; ID 3011: FCV rule
+; Motivo: Atributo/estado de elemento no identificado como equivalente directo EPANET.
+; ID 3013: Acción sin elemento
+; Motivo: La acción no tiene un elemento de red explícito asociado.
+; ID 3014: Referencias rotas
+; Motivo: Condición compuesta/no simple; requiere revisión para [RULES].
+; ID 3015: IF Sin condición vinculada THEN Sin acción vinculada
+; Motivo: Condición compuesta/no simple; requiere revisión para [RULES].
+
+; MAPEO DE ID WATERGEMS -> ID EPANET (espacios por '_' y máximo 31 caracteres)
+; 301 | PMP-1 -> PMP-1
+; 302 | PMP 2 Estación Elevadora Principal Sector Norte -> PMP_2_Estaci_n_Elevadora_Princi
+; 303 | PMP-1 -> PMP-1_2
+; 405 | P-5 -> P-5
+; 501 | TCV-1 -> TCV-1
+; 502 | Válvula Ñandú #2 -> V_lvula__and___2

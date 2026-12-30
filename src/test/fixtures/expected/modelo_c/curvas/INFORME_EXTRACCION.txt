@@ -1,0 +1,14 @@
+WaterGEMS Curve Extractor 1.0.0
+Archivo: modelo_c.wtg.sqlite
+Tamaño: 0.12 MB
+Curvas: 4
+Puntos: 10
+Asociaciones: 7
+Elementos únicos: 6
+Curvas exportadas a EPANET: 0
+
+Tablas detectadas:
+- IdahoPattern_PatternCurve
+
+Advertencias:
+- Las curvas asociadas a patrones se conservan en CSV; EPANET las representa mediante [PATTERNS], no como [CURVES].

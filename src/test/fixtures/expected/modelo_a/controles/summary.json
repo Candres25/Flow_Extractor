@@ -1,0 +1,10 @@
+{
+  "model": "modelo_a.wtg.sqlite",
+  "file_size": 192512,
+  "controls": 15,
+  "associations": 16,
+  "unique_elements": 8,
+  "convertible": 6,
+  "not_converted": 9,
+  "tables": 43
+}

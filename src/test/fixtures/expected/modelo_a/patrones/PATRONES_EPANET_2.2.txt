@@ -1,0 +1,62 @@
+﻿; PATRONES EXTRAIDOS DE WATERGEMS PARA EPANET 2.2
+; Modelo: modelo_a.wtg.sqlite
+; Formato: ID del patron seguido de multiplicadores por periodo.
+; Intervalo observado en WaterGEMS: 1:00. Ajuste PATTERN TIMESTEP a este intervalo en [TIMES].
+; Los valores se construyen con el multiplicador inicial y los puntos temporales sin duplicar el cierre del ciclo.
+; La fecha absoluta WaterGEMS se conserva en CSV, no se aplica como fecha de inicio en EPANET.
+
+[PATTERNS]
+; WaterGEMS ID 1001 | Residencial | categoria 0: Patrón de demanda/multiplicador
+Residencial  0.7  0.62  0.55  0.5  0.52  0.68
+Residencial  0.95  1.31  1.48  1.36  1.22  1.15
+Residencial  1.1  1.18  1.12  1.05  1  1.08
+Residencial  1.25  1.42  1.33  1.12  0.94  0.8
+; WaterGEMS ID 1002 | Comercial Centro | categoria 0: Patrón de demanda/multiplicador
+Comercial_Centro  1  0.8125  0.9375  1.0625  1.1875  0.8125
+Comercial_Centro  0.9375  1.0625  1.1875  0.8125  0.9375  1.0625
+Comercial_Centro  1.1875  0.8125  0.9375  1.0625  1.1875  0.8125
+Comercial_Centro  0.9375  1.0625  1.1875  0.8125  0.9375  1.0625
+; WaterGEMS ID 1003 | Residencial | categoria 0: Patrón de demanda/multiplicador
+Residencial_2  0.8  0.8333333333  0.8666666666  0.8999999999  0.9333333332  0.9666666665
+Residencial_2  0.9999999998  1.0333333331  1.0666666664  1.0999999997  1.133333333  1.1666666663
+; WaterGEMS ID 1004 | Nivel Embalse | categoria 2: Patrón de nivel hidráulico de reservorio
+Nivel_Embalse  1  1  0.99  0.98  0.97  0.96
+Nivel_Embalse  0.95
+; WaterGEMS ID 1005 | Velocidad VSP | categoria 3: Patrón de velocidad de bomba
+Velocidad_VSP  0.85  0.9  1  0.95
+; WaterGEMS ID 1006 | Ajuste PRV | categoria 7: Patrón de ajuste de válvula de presión DEFINICION GENERICA; WaterGEMS la asocia a ajuste de valvula, sin asignacion directa equivalente en EPANET.
+Ajuste_PRV  1  1.2
+; WaterGEMS ID 1011 | Patrón con espacios y símbolos (%) muy largo para EPANET 2.2 | categoria 5: Categoría 5 DEFINICION GENERICA; verifique la semantica antes de asignarla en EPANET.
+Patr_n_con_espacios_y_s_mbolos_  1  2  0.0000001
+
+; PATRONES NO INCLUIDOS EN [PATTERNS] (REQUIEREN REVISION)
+; WaterGEMS ID 1007 | Cierre TCV | Curva de cierre relativo de válvula
+; Motivo: Curva de cierre relativo de válvula; no equivale a un patrón multiplicador [PATTERNS] de EPANET.
+; WaterGEMS ID 1008 | Irregular | Patrón de demanda/multiplicador
+; Motivo: Los tiempos no tienen un intervalo uniforme; EPANET usa un intervalo común para los patrones.
+; WaterGEMS ID 1009 | Sin puntos | Patrón de demanda/multiplicador
+; Motivo: La serie no contiene multiplicadores estándar; requiere conversión específica.
+; WaterGEMS ID 1010 | PATTERN_1010 | Patrón de demanda/multiplicador
+; Motivo: No existe multiplicador inicial para construir el primer periodo de EPANET.
+
+; MAPEO DE ID WATERGEMS -> ID EPANET
+; 1001 | Residencial -> Residencial
+; 1002 | Comercial Centro -> Comercial_Centro
+; 1003 | Residencial -> Residencial_2
+; 1004 | Nivel Embalse -> Nivel_Embalse
+; 1005 | Velocidad VSP -> Velocidad_VSP
+; 1006 | Ajuste PRV -> Ajuste_PRV
+; 1007 | Cierre TCV -> Cierre_TCV
+; 1008 | Irregular -> Irregular
+; 1009 | Sin puntos -> Sin_puntos
+; 1010 | PATTERN_1010 -> PATTERN_1010
+; 1011 | Patrón con espacios y símbolos (%) muy largo para EPANET 2.2 -> Patr_n_con_espacios_y_s_mbolos_
+
+; ASOCIACIONES DE ELEMENTOS (consultar ASOCIACION_PATRONES_ELEMENTOS.csv para detalle)
+; Residencial: J-1 [ID 101; Demanda], J-2 [ID 102; Demanda], J-4 [ID 104; Demanda], J-5 [ID 105; Demanda], J-7 [ID 107; Demanda], J-8 [ID 108; Demanda], J-10 [ID 110; Demanda], J-11 [ID 111; Demanda], J-13 [ID 113; Demanda], J-14 [ID 114; Demanda], J-16 [ID 116; Demanda], J-17 [ID 117; Demanda] ... (+15)
+; Comercial_Centro: J-3 [ID 103; Demanda], J-6 [ID 106; Demanda], J-9 [ID 109; Demanda], J-12 [ID 112; Demanda], J-15 [ID 115; Demanda], J-18 [ID 118; Demanda], J-21 [ID 121; Demanda], J-24 [ID 124; Demanda], J-27 [ID 127; Demanda], J-30 [ID 130; Demanda], J-33 [ID 133; Demanda], J-36 [ID 136; Demanda] ... (+2)
+; Residencial_2: ID_8888 [ID 8888; Demanda]
+; Nivel_Embalse: Embalse Norte [ID 202; Nivel hidráulico de reservorio]
+; Velocidad_VSP: PMP 2 Estación Elevadora Principal Sector Norte [ID 302; Velocidad variable de bomba]
+; Ajuste_PRV: TCV-1 [ID 501; Ajuste de válvula TCV]
+; Cierre_TCV: TCV-1 [ID 501; Cierre relativo TCV]

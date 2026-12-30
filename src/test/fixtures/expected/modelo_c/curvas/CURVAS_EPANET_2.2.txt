@@ -1,0 +1,9 @@
+; Curvas exportadas desde WaterGEMS por WaterGEMS Curve Extractor
+; Compatibilidad EPANET 2.2: PUMP, EFFICIENCY y HEADLOSS directas.
+; Las coordenadas se exportan en las unidades almacenadas por WaterGEMS.
+; Verifique que coincidan con las unidades del modelo EPANET destino.
+
+[CURVES]
+; No se identificaron curvas con conversión directa en este archivo.
+
+[END]

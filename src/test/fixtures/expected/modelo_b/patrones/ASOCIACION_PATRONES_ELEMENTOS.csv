@@ -1,0 +1,4 @@
+﻿pattern_id;epanet_pattern_id;pattern_label;category;element_id;element_label;element_type;element_type_name;relationship;reference_table;reference_field;alternative_id
+21;Horario;Horario;0;12;CN-1;73;Nodo de cliente;Demanda;CustomerNode_Demand_Data;Demand_DemandPattern;
+23;Semanal;Semanal;0;13;X-1;99;Tipo 99;Demanda;CustomerNode_Demand_Data;Demand_DemandPattern;
+22;Cada_2_h;Cada 2 h;0;12;CN-1;73;Nodo de cliente;Demanda unitaria;CustomerNode_Demand_Data;Demand_UnitDemandPatternID;

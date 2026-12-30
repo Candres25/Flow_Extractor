@@ -1,0 +1,17 @@
+{
+  "archivo": "modelo_a.wtg.sqlite",
+  "tamano_mb": 0.18,
+  "curvas": 22,
+  "puntos": 116,
+  "asociaciones": 56,
+  "elementos_unicos": 49,
+  "curvas_epanet": 5,
+  "puntos_epanet": 21,
+  "tablas": 10,
+  "advertencias": [
+    "Se omitió Odd_LabelCurve: no se identificaron columnas X/Y de forma segura.",
+    "Las curvas asociadas a patrones se conservan en CSV; EPANET las representa mediante [PATTERNS], no como [CURVES].",
+    "Las curvas de tanques están almacenadas como relaciones de profundidad/volumen. No se convierten a VOLUME automáticamente porque requieren dimensiones, niveles y unidades del tanque.",
+    "Las series temporales se incluyen en el inventario como datos X/Y, pero no se asignan automáticamente a [CURVES]."
+  ]
+}

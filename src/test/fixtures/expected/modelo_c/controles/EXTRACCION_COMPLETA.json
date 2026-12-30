@@ -1,0 +1,82 @@
+{
+  "version": "1.0.0",
+  "source_file": "modelo_c.wtg.sqlite",
+  "summary": {
+    "model": "modelo_c.wtg.sqlite",
+    "file_size": 131072,
+    "controls": 1,
+    "associations": 1,
+    "unique_elements": 1,
+    "convertible": 1,
+    "not_converted": 0,
+    "tables": 29
+  },
+  "controls": [
+    {
+      "control_id": 41,
+      "control_label": "LC-1",
+      "description": "PMP-1 On",
+      "condition_id": 42,
+      "condition": {
+        "id": 42,
+        "kind": "simple",
+        "description": "Clock time = 6:00 AM",
+        "condition_type": 0,
+        "children": [],
+        "simple_type": 2,
+        "operator_code": 0,
+        "operator": "=",
+        "value_kind": "clock_time",
+        "value": 21600.0,
+        "clock_text": "6:00 AM"
+      },
+      "condition_summary": "Hora reloj = 6:00 AM",
+      "action_id": 43,
+      "action": {
+        "id": 43,
+        "kind": "simple",
+        "description": "PMP-1 On",
+        "action_type": 0,
+        "children": [],
+        "element_id": 14,
+        "action_element_type": 1,
+        "element": {
+          "element_id": 14,
+          "label": "PMP-1",
+          "smart_label": "",
+          "element_type": 68,
+          "element_type_name": "Bomba",
+          "deleted": 0
+        },
+        "ActionPumpStatus": 0,
+        "status_text": "ON",
+        "action_attribute": "Pump Status"
+      },
+      "action_summary": "PMP-1 · Pump Status = ON",
+      "else_action_id": null,
+      "else_action": null,
+      "else_action_summary": "",
+      "control_type": 1,
+      "notes": "",
+      "logical_priority": null,
+      "has_priority": null,
+      "has_else": null,
+      "logical_set_ids": [],
+      "epanet_line": "LINK PMP-1 OPEN AT CLOCKTIME 6:00 AM",
+      "epanet_status": "CONVERTIDO",
+      "epanet_reason": "Condición temporal y estado de conexión convertidos directamente."
+    }
+  ],
+  "associations": [
+    {
+      "control_id": 41,
+      "control_role": "ACCION",
+      "element_id": 14,
+      "element_label": "PMP-1",
+      "element_type": 68,
+      "element_type_name": "Bomba",
+      "action_id": 43,
+      "condition_id": ""
+    }
+  ]
+}

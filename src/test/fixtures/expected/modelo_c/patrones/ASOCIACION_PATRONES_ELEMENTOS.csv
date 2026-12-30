@@ -1,0 +1,8 @@
+﻿pattern_id;epanet_pattern_id;pattern_label;category;element_id;element_label;element_type;element_type_name;relationship;reference_table;reference_field;alternative_id
+23;Clientes;Clientes;0;12;CN-1;73;Nodo de cliente;Demanda;CustomerNode_Demand_Data;Demand_DemandPattern;5
+24;Mixto;Mixto;0;13;CN-2;73;Nodo de cliente;Demanda;CustomerNode_Demand_Data;Demand_DemandPattern;5
+24;Mixto;Mixto;0;11;J-1;55;Nodo de demanda dependiente de presión;Demanda;IdahoDemandNode_Demand_DemandCollection;DemandCollection_DemandPattern;5
+21;PRV_noche;PRV noche;7;31;PRV-1;64;Válvula de presión;Ajuste de válvula de presión;PressureValve_Physical_Data;Physical_SettingPattern;5
+22;PRV_corta;PRV corta;7;31;PRV-1;64;Válvula de presión;Ajuste de válvula de presión;PressureValve_Physical_Data;Physical_SettingPattern;6
+22;PRV_corta;PRV corta;7;32;PRV-2;64;Válvula de presión;Ajuste de válvula de presión;PressureValve_Physical_Data;Physical_SettingPattern;5
+21;PRV_noche;PRV noche;7;33;PRV-3;64;Válvula de presión;Ajuste de válvula de presión;PressureValve_Physical_Data;Physical_SettingPattern;5

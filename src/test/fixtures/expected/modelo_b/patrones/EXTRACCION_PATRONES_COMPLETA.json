@@ -1,0 +1,1566 @@
+{
+  "version": "1.0.0",
+  "source_file": "modelo_b.wtg.sqlite",
+  "summary": {
+    "model": "modelo_b.wtg.sqlite",
+    "file_size": 32768,
+    "patterns": 3,
+    "associations": 3,
+    "unique_elements": 2,
+    "epanet_patterns": 0,
+    "review_patterns": 3,
+    "unused_patterns": 0,
+    "tables": 7,
+    "curve_points": 176
+  },
+  "patterns": [
+    {
+      "SupportElementID": 21,
+      "PatternCategory": 0,
+      "PatternFormat": 0,
+      "IdahoPattern_PatternStartTime": 946684800.5,
+      "IdahoPattern_PatternStartingMultiplier": 1.0,
+      "PatternLabel": "Horario",
+      "PatternSmartLabel": null,
+      "PatternIsDeleted": 0,
+      "pattern_id": 21,
+      "pattern_label": "Horario",
+      "pattern_smart_label": "",
+      "category": 0,
+      "category_name": "Patrón de demanda/multiplicador",
+      "format": 0,
+      "start_time_epoch": 946684800.5,
+      "start_time_utc": "2000-01-01T00:00:00.500000+00:00",
+      "starting_multiplier": 1.0,
+      "starting_relative_closure": null,
+      "starting_gate_opening": null,
+      "curve_points": [
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 3600.0,
+          "time_hours": 1.0,
+          "value": 1.0
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 7200.0,
+          "time_hours": 2.0,
+          "value": 1.1
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 10800.0,
+          "time_hours": 3.0,
+          "value": 1.2
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 14400.0,
+          "time_hours": 4.0,
+          "value": 1.0
+        }
+      ],
+      "series_type": "multiplicador",
+      "series_label": "Multiplicador",
+      "epanet_values": null,
+      "epanet_status": "REVISAR / INTERVALO INCOMPATIBLE",
+      "epanet_reason": "EPANET 2.2 usa un único PATTERN TIMESTEP para todos los patrones; el archivo contiene intervalos diferentes. Se conserva la serie en CSV.",
+      "epanet_pattern_id": "Horario",
+      "association_count": 1,
+      "associated_elements": [12],
+      "point_count": 4,
+      "step_seconds": 3600.0,
+      "step_hours": 1.0
+    },
+    {
+      "SupportElementID": 22,
+      "PatternCategory": 0,
+      "PatternFormat": 0,
+      "IdahoPattern_PatternStartTime": 946684800.5,
+      "IdahoPattern_PatternStartingMultiplier": 1.0,
+      "PatternLabel": "Cada 2 h",
+      "PatternSmartLabel": null,
+      "PatternIsDeleted": 0,
+      "pattern_id": 22,
+      "pattern_label": "Cada 2 h",
+      "pattern_smart_label": "",
+      "category": 0,
+      "category_name": "Patrón de demanda/multiplicador",
+      "format": 0,
+      "start_time_epoch": 946684800.5,
+      "start_time_utc": "2000-01-01T00:00:00.500000+00:00",
+      "starting_multiplier": 1.0,
+      "starting_relative_closure": null,
+      "starting_gate_opening": null,
+      "curve_points": [
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 7200.0,
+          "time_hours": 2.0,
+          "value": 1.0
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 14400.0,
+          "time_hours": 4.0,
+          "value": 1.1
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 21600.0,
+          "time_hours": 6.0,
+          "value": 1.2
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 28800.0,
+          "time_hours": 8.0,
+          "value": 1.0
+        }
+      ],
+      "series_type": "multiplicador",
+      "series_label": "Multiplicador",
+      "epanet_values": null,
+      "epanet_status": "REVISAR / INTERVALO INCOMPATIBLE",
+      "epanet_reason": "EPANET 2.2 usa un único PATTERN TIMESTEP para todos los patrones; el archivo contiene intervalos diferentes. Se conserva la serie en CSV.",
+      "epanet_pattern_id": "Cada_2_h",
+      "association_count": 1,
+      "associated_elements": [12],
+      "point_count": 4,
+      "step_seconds": 7200.0,
+      "step_hours": 2.0
+    },
+    {
+      "SupportElementID": 23,
+      "PatternCategory": 0,
+      "PatternFormat": 0,
+      "IdahoPattern_PatternStartTime": 946684800.5,
+      "IdahoPattern_PatternStartingMultiplier": 1.0,
+      "PatternLabel": "Semanal",
+      "PatternSmartLabel": null,
+      "PatternIsDeleted": 0,
+      "pattern_id": 23,
+      "pattern_label": "Semanal",
+      "pattern_smart_label": "",
+      "category": 0,
+      "category_name": "Patrón de demanda/multiplicador",
+      "format": 0,
+      "start_time_epoch": 946684800.5,
+      "start_time_utc": "2000-01-01T00:00:00.500000+00:00",
+      "starting_multiplier": 1.0,
+      "starting_relative_closure": null,
+      "starting_gate_opening": null,
+      "curve_points": [
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 3600.0,
+          "time_hours": 1.0,
+          "value": 1.0
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 7200.0,
+          "time_hours": 2.0,
+          "value": 1.1
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 10800.0,
+          "time_hours": 3.0,
+          "value": 1.2
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 14400.0,
+          "time_hours": 4.0,
+          "value": 1.3
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 18000.0,
+          "time_hours": 5.0,
+          "value": 1.4
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 21600.0,
+          "time_hours": 6.0,
+          "value": 1.0
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 25200.0,
+          "time_hours": 7.0,
+          "value": 1.1
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 28800.0,
+          "time_hours": 8.0,
+          "value": 1.2
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 32400.0,
+          "time_hours": 9.0,
+          "value": 1.3
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 36000.0,
+          "time_hours": 10.0,
+          "value": 1.4
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 39600.0,
+          "time_hours": 11.0,
+          "value": 1.0
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 43200.0,
+          "time_hours": 12.0,
+          "value": 1.1
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 46800.0,
+          "time_hours": 13.0,
+          "value": 1.2
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 50400.0,
+          "time_hours": 14.0,
+          "value": 1.3
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 54000.0,
+          "time_hours": 15.0,
+          "value": 1.4
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 57600.0,
+          "time_hours": 16.0,
+          "value": 1.0
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 61200.0,
+          "time_hours": 17.0,
+          "value": 1.1
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 64800.0,
+          "time_hours": 18.0,
+          "value": 1.2
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 68400.0,
+          "time_hours": 19.0,
+          "value": 1.3
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 72000.0,
+          "time_hours": 20.0,
+          "value": 1.4
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 75600.0,
+          "time_hours": 21.0,
+          "value": 1.0
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 79200.0,
+          "time_hours": 22.0,
+          "value": 1.1
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 82800.0,
+          "time_hours": 23.0,
+          "value": 1.2
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 86400.0,
+          "time_hours": 24.0,
+          "value": 1.3
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 90000.0,
+          "time_hours": 25.0,
+          "value": 1.4
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 93600.0,
+          "time_hours": 26.0,
+          "value": 1.0
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 97200.0,
+          "time_hours": 27.0,
+          "value": 1.1
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 100800.0,
+          "time_hours": 28.0,
+          "value": 1.2
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 104400.0,
+          "time_hours": 29.0,
+          "value": 1.3
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 108000.0,
+          "time_hours": 30.0,
+          "value": 1.4
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 111600.0,
+          "time_hours": 31.0,
+          "value": 1.0
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 115200.0,
+          "time_hours": 32.0,
+          "value": 1.1
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 118800.0,
+          "time_hours": 33.0,
+          "value": 1.2
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 122400.0,
+          "time_hours": 34.0,
+          "value": 1.3
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 126000.0,
+          "time_hours": 35.0,
+          "value": 1.4
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 129600.0,
+          "time_hours": 36.0,
+          "value": 1.0
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 133200.0,
+          "time_hours": 37.0,
+          "value": 1.1
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 136800.0,
+          "time_hours": 38.0,
+          "value": 1.2
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 140400.0,
+          "time_hours": 39.0,
+          "value": 1.3
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 144000.0,
+          "time_hours": 40.0,
+          "value": 1.4
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 147600.0,
+          "time_hours": 41.0,
+          "value": 1.0
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 151200.0,
+          "time_hours": 42.0,
+          "value": 1.1
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 154800.0,
+          "time_hours": 43.0,
+          "value": 1.2
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 158400.0,
+          "time_hours": 44.0,
+          "value": 1.3
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 162000.0,
+          "time_hours": 45.0,
+          "value": 1.4
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 165600.0,
+          "time_hours": 46.0,
+          "value": 1.0
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 169200.0,
+          "time_hours": 47.0,
+          "value": 1.1
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 172800.0,
+          "time_hours": 48.0,
+          "value": 1.2
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 176400.0,
+          "time_hours": 49.0,
+          "value": 1.3
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 180000.0,
+          "time_hours": 50.0,
+          "value": 1.4
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 183600.0,
+          "time_hours": 51.0,
+          "value": 1.0
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 187200.0,
+          "time_hours": 52.0,
+          "value": 1.1
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 190800.0,
+          "time_hours": 53.0,
+          "value": 1.2
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 194400.0,
+          "time_hours": 54.0,
+          "value": 1.3
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 198000.0,
+          "time_hours": 55.0,
+          "value": 1.4
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 201600.0,
+          "time_hours": 56.0,
+          "value": 1.0
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 205200.0,
+          "time_hours": 57.0,
+          "value": 1.1
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 208800.0,
+          "time_hours": 58.0,
+          "value": 1.2
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 212400.0,
+          "time_hours": 59.0,
+          "value": 1.3
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 216000.0,
+          "time_hours": 60.0,
+          "value": 1.4
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 219600.0,
+          "time_hours": 61.0,
+          "value": 1.0
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 223200.0,
+          "time_hours": 62.0,
+          "value": 1.1
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 226800.0,
+          "time_hours": 63.0,
+          "value": 1.2
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 230400.0,
+          "time_hours": 64.0,
+          "value": 1.3
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 234000.0,
+          "time_hours": 65.0,
+          "value": 1.4
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 237600.0,
+          "time_hours": 66.0,
+          "value": 1.0
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 241200.0,
+          "time_hours": 67.0,
+          "value": 1.1
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 244800.0,
+          "time_hours": 68.0,
+          "value": 1.2
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 248400.0,
+          "time_hours": 69.0,
+          "value": 1.3
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 252000.0,
+          "time_hours": 70.0,
+          "value": 1.4
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 255600.0,
+          "time_hours": 71.0,
+          "value": 1.0
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 259200.0,
+          "time_hours": 72.0,
+          "value": 1.1
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 262800.0,
+          "time_hours": 73.0,
+          "value": 1.2
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 266400.0,
+          "time_hours": 74.0,
+          "value": 1.3
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 270000.0,
+          "time_hours": 75.0,
+          "value": 1.4
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 273600.0,
+          "time_hours": 76.0,
+          "value": 1.0
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 277200.0,
+          "time_hours": 77.0,
+          "value": 1.1
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 280800.0,
+          "time_hours": 78.0,
+          "value": 1.2
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 284400.0,
+          "time_hours": 79.0,
+          "value": 1.3
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 288000.0,
+          "time_hours": 80.0,
+          "value": 1.4
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 291600.0,
+          "time_hours": 81.0,
+          "value": 1.0
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 295200.0,
+          "time_hours": 82.0,
+          "value": 1.1
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 298800.0,
+          "time_hours": 83.0,
+          "value": 1.2
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 302400.0,
+          "time_hours": 84.0,
+          "value": 1.3
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 306000.0,
+          "time_hours": 85.0,
+          "value": 1.4
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 309600.0,
+          "time_hours": 86.0,
+          "value": 1.0
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 313200.0,
+          "time_hours": 87.0,
+          "value": 1.1
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 316800.0,
+          "time_hours": 88.0,
+          "value": 1.2
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 320400.0,
+          "time_hours": 89.0,
+          "value": 1.3
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 324000.0,
+          "time_hours": 90.0,
+          "value": 1.4
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 327600.0,
+          "time_hours": 91.0,
+          "value": 1.0
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 331200.0,
+          "time_hours": 92.0,
+          "value": 1.1
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 334800.0,
+          "time_hours": 93.0,
+          "value": 1.2
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 338400.0,
+          "time_hours": 94.0,
+          "value": 1.3
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 342000.0,
+          "time_hours": 95.0,
+          "value": 1.4
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 345600.0,
+          "time_hours": 96.0,
+          "value": 1.0
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 349200.0,
+          "time_hours": 97.0,
+          "value": 1.1
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 352800.0,
+          "time_hours": 98.0,
+          "value": 1.2
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 356400.0,
+          "time_hours": 99.0,
+          "value": 1.3
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 360000.0,
+          "time_hours": 100.0,
+          "value": 1.4
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 363600.0,
+          "time_hours": 101.0,
+          "value": 1.0
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 367200.0,
+          "time_hours": 102.0,
+          "value": 1.1
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 370800.0,
+          "time_hours": 103.0,
+          "value": 1.2
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 374400.0,
+          "time_hours": 104.0,
+          "value": 1.3
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 378000.0,
+          "time_hours": 105.0,
+          "value": 1.4
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 381600.0,
+          "time_hours": 106.0,
+          "value": 1.0
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 385200.0,
+          "time_hours": 107.0,
+          "value": 1.1
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 388800.0,
+          "time_hours": 108.0,
+          "value": 1.2
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 392400.0,
+          "time_hours": 109.0,
+          "value": 1.3
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 396000.0,
+          "time_hours": 110.0,
+          "value": 1.4
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 399600.0,
+          "time_hours": 111.0,
+          "value": 1.0
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 403200.0,
+          "time_hours": 112.0,
+          "value": 1.1
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 406800.0,
+          "time_hours": 113.0,
+          "value": 1.2
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 410400.0,
+          "time_hours": 114.0,
+          "value": 1.3
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 414000.0,
+          "time_hours": 115.0,
+          "value": 1.4
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 417600.0,
+          "time_hours": 116.0,
+          "value": 1.0
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 421200.0,
+          "time_hours": 117.0,
+          "value": 1.1
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 424800.0,
+          "time_hours": 118.0,
+          "value": 1.2
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 428400.0,
+          "time_hours": 119.0,
+          "value": 1.3
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 432000.0,
+          "time_hours": 120.0,
+          "value": 1.4
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 435600.0,
+          "time_hours": 121.0,
+          "value": 1.0
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 439200.0,
+          "time_hours": 122.0,
+          "value": 1.1
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 442800.0,
+          "time_hours": 123.0,
+          "value": 1.2
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 446400.0,
+          "time_hours": 124.0,
+          "value": 1.3
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 450000.0,
+          "time_hours": 125.0,
+          "value": 1.4
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 453600.0,
+          "time_hours": 126.0,
+          "value": 1.0
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 457200.0,
+          "time_hours": 127.0,
+          "value": 1.1
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 460800.0,
+          "time_hours": 128.0,
+          "value": 1.2
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 464400.0,
+          "time_hours": 129.0,
+          "value": 1.3
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 468000.0,
+          "time_hours": 130.0,
+          "value": 1.4
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 471600.0,
+          "time_hours": 131.0,
+          "value": 1.0
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 475200.0,
+          "time_hours": 132.0,
+          "value": 1.1
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 478800.0,
+          "time_hours": 133.0,
+          "value": 1.2
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 482400.0,
+          "time_hours": 134.0,
+          "value": 1.3
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 486000.0,
+          "time_hours": 135.0,
+          "value": 1.4
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 489600.0,
+          "time_hours": 136.0,
+          "value": 1.0
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 493200.0,
+          "time_hours": 137.0,
+          "value": 1.1
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 496800.0,
+          "time_hours": 138.0,
+          "value": 1.2
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 500400.0,
+          "time_hours": 139.0,
+          "value": 1.3
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 504000.0,
+          "time_hours": 140.0,
+          "value": 1.4
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 507600.0,
+          "time_hours": 141.0,
+          "value": 1.0
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 511200.0,
+          "time_hours": 142.0,
+          "value": 1.1
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 514800.0,
+          "time_hours": 143.0,
+          "value": 1.2
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 518400.0,
+          "time_hours": 144.0,
+          "value": 1.3
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 522000.0,
+          "time_hours": 145.0,
+          "value": 1.4
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 525600.0,
+          "time_hours": 146.0,
+          "value": 1.0
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 529200.0,
+          "time_hours": 147.0,
+          "value": 1.1
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 532800.0,
+          "time_hours": 148.0,
+          "value": 1.2
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 536400.0,
+          "time_hours": 149.0,
+          "value": 1.3
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 540000.0,
+          "time_hours": 150.0,
+          "value": 1.4
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 543600.0,
+          "time_hours": 151.0,
+          "value": 1.0
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 547200.0,
+          "time_hours": 152.0,
+          "value": 1.1
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 550800.0,
+          "time_hours": 153.0,
+          "value": 1.2
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 554400.0,
+          "time_hours": 154.0,
+          "value": 1.3
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 558000.0,
+          "time_hours": 155.0,
+          "value": 1.4
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 561600.0,
+          "time_hours": 156.0,
+          "value": 1.0
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 565200.0,
+          "time_hours": 157.0,
+          "value": 1.1
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 568800.0,
+          "time_hours": 158.0,
+          "value": 1.2
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 572400.0,
+          "time_hours": 159.0,
+          "value": 1.3
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 576000.0,
+          "time_hours": 160.0,
+          "value": 1.4
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 579600.0,
+          "time_hours": 161.0,
+          "value": 1.0
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 583200.0,
+          "time_hours": 162.0,
+          "value": 1.1
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 586800.0,
+          "time_hours": 163.0,
+          "value": 1.2
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 590400.0,
+          "time_hours": 164.0,
+          "value": 1.3
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 594000.0,
+          "time_hours": 165.0,
+          "value": 1.4
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 597600.0,
+          "time_hours": 166.0,
+          "value": 1.0
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 601200.0,
+          "time_hours": 167.0,
+          "value": 1.1
+        },
+        {
+          "table": "IdahoPattern_PatternCurve",
+          "series_type": "multiplicador",
+          "series_label": "Multiplicador",
+          "time_seconds": 604800.0,
+          "time_hours": 168.0,
+          "value": 1.0
+        }
+      ],
+      "series_type": "multiplicador",
+      "series_label": "Multiplicador",
+      "epanet_values": null,
+      "epanet_status": "REVISAR / INTERVALO INCOMPATIBLE",
+      "epanet_reason": "EPANET 2.2 usa un único PATTERN TIMESTEP para todos los patrones; el archivo contiene intervalos diferentes. Se conserva la serie en CSV.",
+      "epanet_pattern_id": "Semanal",
+      "association_count": 1,
+      "associated_elements": [13],
+      "point_count": 168,
+      "step_seconds": 3600.0,
+      "step_hours": 1.0
+    }
+  ],
+  "associations": [
+    {
+      "pattern_id": 21,
+      "pattern_label": "Horario",
+      "element_id": 12,
+      "element_label": "CN-1",
+      "element_type": 73,
+      "element_type_name": "Nodo de cliente",
+      "relationship": "Demanda",
+      "reference_table": "CustomerNode_Demand_Data",
+      "reference_field": "Demand_DemandPattern",
+      "alternative_id": null
+    },
+    {
+      "pattern_id": 23,
+      "pattern_label": "Semanal",
+      "element_id": 13,
+      "element_label": "X-1",
+      "element_type": 99,
+      "element_type_name": "Tipo 99",
+      "relationship": "Demanda",
+      "reference_table": "CustomerNode_Demand_Data",
+      "reference_field": "Demand_DemandPattern",
+      "alternative_id": null
+    },
+    {
+      "pattern_id": 22,
+      "pattern_label": "Cada 2 h",
+      "element_id": 12,
+      "element_label": "CN-1",
+      "element_type": 73,
+      "element_type_name": "Nodo de cliente",
+      "relationship": "Demanda unitaria",
+      "reference_table": "CustomerNode_Demand_Data",
+      "reference_field": "Demand_UnitDemandPatternID",
+      "alternative_id": null
+    }
+  ]
+}

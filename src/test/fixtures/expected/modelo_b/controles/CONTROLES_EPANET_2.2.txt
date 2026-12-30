@@ -1,0 +1,11 @@
+﻿; CONTROLES EXTRAIDOS DE WATERGEMS PARA EPANET 2.2
+; Modelo: modelo_b.wtg.sqlite
+; Solo se incluyen conversiones automáticas inequívocas.
+; Compruebe que todos los IDs del bloque existen en la red de destino.
+
+[CONTROLS]
+; No hay controles convertibles automáticamente.
+
+; CONTROLES NO CONVERTIDOS AUTOMÁTICAMENTE
+
+; MAPEO DE ID WATERGEMS -> ID EPANET (espacios por '_' y máximo 31 caracteres)

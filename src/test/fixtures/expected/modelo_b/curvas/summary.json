@@ -1,0 +1,14 @@
+{
+  "archivo": "modelo_b.wtg.sqlite",
+  "tamano_mb": 0.03,
+  "curvas": 3,
+  "puntos": 176,
+  "asociaciones": 0,
+  "elementos_unicos": 0,
+  "curvas_epanet": 0,
+  "puntos_epanet": 0,
+  "tablas": 1,
+  "advertencias": [
+    "Las curvas asociadas a patrones se conservan en CSV; EPANET las representa mediante [PATTERNS], no como [CURVES]."
+  ]
+}

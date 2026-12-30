@@ -1,0 +1,19 @@
+﻿WATERGEMS CONTROL EXTRACTOR 1.0.0
+Modelo: modelo_c.wtg.sqlite
+Controles extraídos: 1
+================================================================================================
+
+CONTROL 1
+ID interno: 41
+Etiqueta: LC-1
+Descripción WaterGEMS: PMP-1 On
+Condición ID 42: Hora reloj = 6:00 AM
+Acción ID 43: PMP-1 · Pump Status = ON
+EPANET: CONVERTIDO
+Motivo: Condición temporal y estado de conexión convertidos directamente.
+Sintaxis: LINK PMP-1 OPEN AT CLOCKTIME 6:00 AM
+Elementos asociados:
+  - ACCION: ID=14 | Etiqueta=PMP-1 | Tipo=Bomba
+
+------------------------------------------------------------------------------------------------
+

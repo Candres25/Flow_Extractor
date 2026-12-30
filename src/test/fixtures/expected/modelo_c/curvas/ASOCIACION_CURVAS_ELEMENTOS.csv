@@ -1,0 +1,8 @@
+﻿curve_id,curve_name,source_id,element_id,element_label,element_type_code,association_table,association_field,epanet_id
+IdahoPattern_PatternCurve:21:,PRV noche - PatternCurve,21,31,PRV-1,64,PressureValve_Physical_Data,Physical_SettingPattern,
+IdahoPattern_PatternCurve:21:,PRV noche - PatternCurve,21,33,PRV-3,64,PressureValve_Physical_Data,Physical_SettingPattern,
+IdahoPattern_PatternCurve:22:,PRV corta - PatternCurve,22,31,PRV-1,64,PressureValve_Physical_Data,Physical_SettingPattern,
+IdahoPattern_PatternCurve:22:,PRV corta - PatternCurve,22,32,PRV-2,64,PressureValve_Physical_Data,Physical_SettingPattern,
+IdahoPattern_PatternCurve:23:,Clientes - PatternCurve,23,12,CN-1,73,CustomerNode_Demand_Data,Demand_DemandPattern,
+IdahoPattern_PatternCurve:24:,Mixto - PatternCurve,24,11,J-1,55,IdahoDemandNode_Demand_DemandCollection,DemandCollection_DemandPattern,
+IdahoPattern_PatternCurve:24:,Mixto - PatternCurve,24,13,CN-2,73,CustomerNode_Demand_Data,Demand_DemandPattern,

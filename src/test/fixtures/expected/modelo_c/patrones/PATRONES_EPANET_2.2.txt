@@ -1,0 +1,31 @@
+﻿; PATRONES EXTRAIDOS DE WATERGEMS PARA EPANET 2.2
+; Modelo: modelo_c.wtg.sqlite
+; Formato: ID del patron seguido de multiplicadores por periodo.
+; ADVERTENCIA: los patrones exportados no comparten un intervalo único; revise [TIMES] PATTERN TIMESTEP.
+; Los valores se construyen con el multiplicador inicial y los puntos temporales sin duplicar el cierre del ciclo.
+; La fecha absoluta WaterGEMS se conserva en CSV, no se aplica como fecha de inicio en EPANET.
+
+[PATTERNS]
+; No se encontraron series de multiplicadores convertibles.
+
+; PATRONES NO INCLUIDOS EN [PATTERNS] (REQUIEREN REVISION)
+; WaterGEMS ID 21 | PRV noche | Patrón de ajuste de válvula de presión
+; Motivo: Los tiempos no tienen un intervalo uniforme; EPANET usa un intervalo común para los patrones.
+; WaterGEMS ID 22 | PRV corta | Patrón de ajuste de válvula de presión
+; Motivo: EPANET 2.2 usa un único PATTERN TIMESTEP para todos los patrones; el archivo contiene intervalos diferentes. Se conserva la serie en CSV.
+; WaterGEMS ID 23 | Clientes | Patrón de demanda/multiplicador
+; Motivo: EPANET 2.2 usa un único PATTERN TIMESTEP para todos los patrones; el archivo contiene intervalos diferentes. Se conserva la serie en CSV.
+; WaterGEMS ID 24 | Mixto | Patrón de demanda/multiplicador
+; Motivo: EPANET 2.2 usa un único PATTERN TIMESTEP para todos los patrones; el archivo contiene intervalos diferentes. Se conserva la serie en CSV.
+
+; MAPEO DE ID WATERGEMS -> ID EPANET
+; 21 | PRV noche -> PRV_noche
+; 22 | PRV corta -> PRV_corta
+; 23 | Clientes -> Clientes
+; 24 | Mixto -> Mixto
+
+; ASOCIACIONES DE ELEMENTOS (consultar ASOCIACION_PATRONES_ELEMENTOS.csv para detalle)
+; PRV_noche: PRV-1 [ID 31; Ajuste de válvula de presión], PRV-3 [ID 33; Ajuste de válvula de presión]
+; PRV_corta: PRV-1 [ID 31; Ajuste de válvula de presión], PRV-2 [ID 32; Ajuste de válvula de presión]
+; Clientes: CN-1 [ID 12; Demanda]
+; Mixto: CN-2 [ID 13; Demanda], J-1 [ID 11; Demanda]

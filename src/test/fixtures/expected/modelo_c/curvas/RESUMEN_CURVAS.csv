@@ -1,0 +1,5 @@
+﻿curve_id,curve_name,curve_type,source_table,source_id,alternative_id,point_count,x_label,y_label,epanet_type,epanet_id,association_count,conversion_status,conversion_note
+IdahoPattern_PatternCurve:21:,PRV noche - PatternCurve,IdahoPattern_PatternCurve,Curva de patrón,21,,4,Tiempo desde inicio,Multiplicador,,,2,NO CONVERTIBLE A CURVES,Pertenece a un patrón/perfil temporal; usar [PATTERNS] o controles según el caso.
+IdahoPattern_PatternCurve:22:,PRV corta - PatternCurve,IdahoPattern_PatternCurve,Curva de patrón,22,,2,Tiempo desde inicio,Multiplicador,,,2,NO CONVERTIBLE A CURVES,Pertenece a un patrón/perfil temporal; usar [PATTERNS] o controles según el caso.
+IdahoPattern_PatternCurve:23:,Clientes - PatternCurve,IdahoPattern_PatternCurve,Curva de patrón,23,,2,Tiempo desde inicio,Multiplicador,,,1,NO CONVERTIBLE A CURVES,Pertenece a un patrón/perfil temporal; usar [PATTERNS] o controles según el caso.
+IdahoPattern_PatternCurve:24:,Mixto - PatternCurve,IdahoPattern_PatternCurve,Curva de patrón,24,,2,Tiempo desde inicio,Multiplicador,,,2,NO CONVERTIBLE A CURVES,Pertenece a un patrón/perfil temporal; usar [PATTERNS] o controles según el caso.

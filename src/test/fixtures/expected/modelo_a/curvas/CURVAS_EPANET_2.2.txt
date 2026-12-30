@@ -1,0 +1,38 @@
+; Curvas exportadas desde WaterGEMS por WaterGEMS Curve Extractor
+; Compatibilidad EPANET 2.2: PUMP, EFFICIENCY y HEADLOSS directas.
+; Las coordenadas se exportan en las unidades almacenadas por WaterGEMS.
+; Verifique que coincidan con las unidades del modelo EPANET destino.
+
+[CURVES]
+
+;HEADLOSS: GPV Curve - GpvHeadlossFlowCurve | origen=2003 | tabla=GpvHeadlossCurve_GpvHeadlossFlowCurve
+C_2003_GpvHeadlossFlowCurve                      0                  0
+C_2003_GpvHeadlossFlowCurve                     10                0.5
+C_2003_GpvHeadlossFlowCurve                     20                  2
+C_2003_GpvHeadlossFlowCurve            1234567.891         1.2345e-05
+
+;EFFICIENCY: Bomba 50HP - DischargeEfficiencyCurve | origen=2001 | tabla=IdahoPumpDefinition_DischargeEfficiencyCurve
+C_2001_DischargeEfficiencyCurve                  0                  0
+C_2001_DischargeEfficiencyCurve                 25               55.5
+C_2001_DischargeEfficiencyCurve                 50                 70
+C_2001_DischargeEfficiencyCurve                 75                 62
+
+;PUMP: Bomba 50HP - PumpCurve | origen=2001 | tabla=IdahoPumpDefinition_PumpCurve
+C_2001_PumpCurve                                 0                 60
+C_2001_PumpCurve                              25.5              52.25
+C_2001_PumpCurve                                50                 38
+C_2001_PumpCurve                                75       15.123456789
+
+;PUMP: Def-Smart - PumpCurve | origen=2002 | tabla=IdahoPumpDefinition_PumpCurve
+C_2002_PumpCurve                                 0                 90
+C_2002_PumpCurve                             38.25             78.375
+C_2002_PumpCurve                                75                 57
+C_2002_PumpCurve                             112.5      22.6851851835
+
+;PUMP: Bomba PumpCurve | origen=2006 | tabla=IdahoPumpDefinition_PumpCurve
+C_2006_PumpCurve                                 0                 45
+C_2006_PumpCurve                            19.125            39.1875
+C_2006_PumpCurve                              37.5               28.5
+C_2006_PumpCurve                             56.25      11.3425925918
+
+[END]

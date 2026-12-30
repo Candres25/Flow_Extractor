@@ -1,0 +1,12 @@
+{
+  "model": "modelo_a.wtg.sqlite",
+  "file_size": 192512,
+  "patterns": 11,
+  "associations": 46,
+  "unique_elements": 45,
+  "epanet_patterns": 7,
+  "review_patterns": 4,
+  "unused_patterns": 4,
+  "tables": 43,
+  "curve_points": 80
+}

@@ -1,0 +1,2 @@
+﻿control_id;control_label;description;condition_id;condition_summary;action_id;action_summary;else_action_id;else_action_summary;epanet_status;epanet_line;epanet_reason;notes
+41;LC-1;PMP-1 On;42;Hora reloj = 6:00 AM;43;PMP-1 · Pump Status = ON;;;CONVERTIDO;LINK PMP-1 OPEN AT CLOCKTIME 6:00 AM;Condición temporal y estado de conexión convertidos directamente.;

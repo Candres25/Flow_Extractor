@@ -1,0 +1,11 @@
+﻿curve_id,curve_name,curve_type,source_table,source_id,alternative_id,point_no,x_label,y_label,x,y,epanet_type,epanet_id
+IdahoPattern_PatternCurve:21:,PRV noche - PatternCurve,Curva de patrón,IdahoPattern_PatternCurve,21,,1,Tiempo desde inicio,Multiplicador,21600,1.2,,
+IdahoPattern_PatternCurve:21:,PRV noche - PatternCurve,Curva de patrón,IdahoPattern_PatternCurve,21,,2,Tiempo desde inicio,Multiplicador,43200,1.2,,
+IdahoPattern_PatternCurve:21:,PRV noche - PatternCurve,Curva de patrón,IdahoPattern_PatternCurve,21,,3,Tiempo desde inicio,Multiplicador,79200,0.8,,
+IdahoPattern_PatternCurve:21:,PRV noche - PatternCurve,Curva de patrón,IdahoPattern_PatternCurve,21,,4,Tiempo desde inicio,Multiplicador,86400,0.8,,
+IdahoPattern_PatternCurve:22:,PRV corta - PatternCurve,Curva de patrón,IdahoPattern_PatternCurve,22,,1,Tiempo desde inicio,Multiplicador,5400,0.5,,
+IdahoPattern_PatternCurve:22:,PRV corta - PatternCurve,Curva de patrón,IdahoPattern_PatternCurve,22,,2,Tiempo desde inicio,Multiplicador,10800,1.5,,
+IdahoPattern_PatternCurve:23:,Clientes - PatternCurve,Curva de patrón,IdahoPattern_PatternCurve,23,,1,Tiempo desde inicio,Multiplicador,3600,1.1,,
+IdahoPattern_PatternCurve:23:,Clientes - PatternCurve,Curva de patrón,IdahoPattern_PatternCurve,23,,2,Tiempo desde inicio,Multiplicador,7200,0.9,,
+IdahoPattern_PatternCurve:24:,Mixto - PatternCurve,Curva de patrón,IdahoPattern_PatternCurve,24,,1,Tiempo desde inicio,Multiplicador,3600,1.3,,
+IdahoPattern_PatternCurve:24:,Mixto - PatternCurve,Curva de patrón,IdahoPattern_PatternCurve,24,,2,Tiempo desde inicio,Multiplicador,7200,0.7,,

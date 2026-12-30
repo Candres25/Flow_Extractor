@@ -1,0 +1,212 @@
+﻿WATERGEMS CONTROL EXTRACTOR 1.0.0
+Modelo: modelo_a.wtg.sqlite
+Controles extraídos: 15
+================================================================================================
+
+CONTROL 1
+ID interno: 3001
+Etiqueta: LC-1
+Descripción WaterGEMS: IF Clock time = 6:00 AM THEN PMP-1 Pump Status = On
+Condición ID 3101: Hora reloj = 6:00 AM
+Acción ID 3201: PMP-1 · Pump Status = ON
+EPANET: CONVERTIDO
+Motivo: Condición temporal y estado de conexión convertidos directamente.
+Sintaxis: LINK PMP-1 OPEN AT CLOCKTIME 6:00 AM
+Elementos asociados:
+  - ACCION: ID=301 | Etiqueta=PMP-1 | Tipo=Bomba
+
+------------------------------------------------------------------------------------------------
+
+CONTROL 2
+ID interno: 3002
+Etiqueta: LC-2
+Descripción WaterGEMS: IF Clock time = 10:30 PM THEN PMP 2 Pump Status = Off
+Condición ID 3102: Hora reloj = 10:30 PM
+Acción ID 3202: PMP 2 Estación Elevadora Principal Sector Norte · Pump Status = OFF
+EPANET: CONVERTIDO
+Motivo: Condición temporal y estado de conexión convertidos directamente.
+Sintaxis: LINK PMP_2_Estaci_n_Elevadora_Princi CLOSED AT CLOCKTIME 10:30 PM
+Notas: Turno nocturno; revisar
+Elementos asociados:
+  - ACCION: ID=302 | Etiqueta=PMP 2 Estación Elevadora Principal Sector Norte | Tipo=Bomba
+
+------------------------------------------------------------------------------------------------
+
+CONTROL 3
+ID interno: 3003
+Etiqueta: ID_3003
+Descripción WaterGEMS: IF Time from start = 2.5 hours THEN P-5 Pipe Status = Closed
+Condición ID 3103: Tiempo desde inicio = 2.5 h
+Acción ID 3203: P-5 · Pipe Status = CLOSED
+EPANET: CONVERTIDO
+Motivo: Condición temporal y estado de conexión convertidos directamente.
+Sintaxis: LINK P-5 CLOSED AT TIME 2.5
+Elementos asociados:
+  - ACCION: ID=405 | Etiqueta=P-5 | Tipo=Tubería
+
+------------------------------------------------------------------------------------------------
+
+CONTROL 4
+ID interno: 3004
+Etiqueta: ID_3004
+Descripción WaterGEMS: IF Time from start >= 12 hours THEN PMP-1 On
+Condición ID 3104: Tiempo desde inicio >= 12 h
+Acción ID 3201: PMP-1 · Pump Status = ON
+EPANET: REVISAR / NO CONVERTIDO
+Motivo: El comparador no es igualdad (=); no se fuerza una equivalencia en [CONTROLS].
+Elementos asociados:
+  - ACCION: ID=301 | Etiqueta=PMP-1 | Tipo=Bomba
+
+------------------------------------------------------------------------------------------------
+
+CONTROL 5
+ID interno: 3005
+Etiqueta: ID_3005
+Descripción WaterGEMS: IF T-1 Hydraulic Grade < 12.5 m THEN PMP 2 Off
+Condición ID 3105: T-1 Hydraulic Grade < 12.5 m
+Acción ID 3202: PMP 2 Estación Elevadora Principal Sector Norte · Pump Status = OFF
+Acción ELSE ID 3201: PMP-1 · Pump Status = ON
+EPANET: REVISAR / NO CONVERTIDO
+Motivo: El comparador no es igualdad (=); no se fuerza una equivalencia en [CONTROLS].
+Elementos asociados:
+  - ACCION: ID=302 | Etiqueta=PMP 2 Estación Elevadora Principal Sector Norte | Tipo=Bomba
+  - CONDICION: ID=601 | Etiqueta=T-1 | Tipo=Elemento de red
+  - ACCION ELSE: ID=301 | Etiqueta=PMP-1 | Tipo=Bomba
+
+------------------------------------------------------------------------------------------------
+
+CONTROL 6
+ID interno: 3006
+Etiqueta: ID_3006
+Descripción WaterGEMS: IF System demand > 100 L/s THEN TCV-1 · TCV Status = CLOSED
+Condición ID 3106: System demand > 100 L/s
+Acción ID 3204: TCV-1 · TCV Status = CLOSED
+EPANET: REVISAR / NO CONVERTIDO
+Motivo: El comparador no es igualdad (=); no se fuerza una equivalencia en [CONTROLS].
+Elementos asociados:
+  - ACCION: ID=501 | Etiqueta=TCV-1 | Tipo=Válvula
+
+------------------------------------------------------------------------------------------------
+
+CONTROL 7
+ID interno: 3007
+Etiqueta: ID_3007
+Descripción WaterGEMS: IF T-1 Hydraulic Grade < 12.5 m AND Hora reloj = 6:00 AM THEN PMP-1 · Pump Status = ON + P-5 · Pipe Status = CLOSED
+Condición ID 3107: T-1 Hydraulic Grade < 12.5 m AND Hora reloj = 6:00 AM
+Acción ID 3208: PMP-1 · Pump Status = ON + P-5 · Pipe Status = CLOSED
+EPANET: REVISAR / NO CONVERTIDO
+Motivo: Condición compuesta/no simple; requiere revisión para [RULES].
+Elementos asociados:
+  - ACCION: ID=301 | Etiqueta=PMP-1 | Tipo=Bomba
+  - ACCION: ID=405 | Etiqueta=P-5 | Tipo=Tubería
+  - CONDICION: ID=601 | Etiqueta=T-1 | Tipo=Elemento de red
+
+------------------------------------------------------------------------------------------------
+
+CONTROL 8
+ID interno: 3008
+Etiqueta: ID_3008
+Descripción WaterGEMS: IF Time from start = 24 hours THEN TCV-1 Closed
+Condición ID 3108: Tiempo desde inicio = 24 h
+Acción ID 3204: TCV-1 · TCV Status = CLOSED
+EPANET: CONVERTIDO
+Motivo: Condición temporal y estado de conexión convertidos directamente.
+Sintaxis: LINK TCV-1 CLOSED AT TIME 24
+Elementos asociados:
+  - ACCION: ID=501 | Etiqueta=TCV-1 | Tipo=Válvula
+
+------------------------------------------------------------------------------------------------
+
+CONTROL 9
+ID interno: 3009
+Etiqueta: ID_3009
+Descripción WaterGEMS: IF Tiempo desde inicio = 2.5 h THEN Válvula Ñandú #2 · TCV Status = INACTIVE
+Condición ID 3103: Tiempo desde inicio = 2.5 h
+Acción ID 3205: Válvula Ñandú #2 · TCV Status = INACTIVE
+EPANET: REVISAR / NO CONVERTIDO
+Motivo: WaterGEMS indica INACTIVE; no se equipara automáticamente con OPEN/ACTIVE en EPANET.
+Elementos asociados:
+  - ACCION: ID=502 | Etiqueta=Válvula Ñandú #2 | Tipo=Válvula
+
+------------------------------------------------------------------------------------------------
+
+CONTROL 10
+ID interno: 3010
+Etiqueta: ID_3010
+Descripción WaterGEMS: IF Clock THEN speed 0.85
+Condición ID 3101: Hora reloj = 6:00 AM
+Acción ID 3206: PMP-1 (dup) Relative Speed = 0.85
+EPANET: CONVERTIDO
+Motivo: Condición temporal y estado de conexión convertidos directamente.
+Sintaxis: LINK PMP-1_2 0.85 AT CLOCKTIME 6:00 AM
+Elementos asociados:
+  - ACCION: ID=303 | Etiqueta=PMP-1 | Tipo=Bomba
+
+------------------------------------------------------------------------------------------------
+
+CONTROL 11
+ID interno: 3011
+Etiqueta: ID_3011
+Descripción WaterGEMS: FCV rule
+Condición ID 3101: Hora reloj = 6:00 AM
+Acción ID 3207: FCV-9 · FCV Status = Código 2
+EPANET: REVISAR / NO CONVERTIDO
+Motivo: Atributo/estado de elemento no identificado como equivalente directo EPANET.
+Elementos asociados:
+  - ACCION: ID=701 | Etiqueta=FCV-9 | Tipo=Elemento de red
+
+------------------------------------------------------------------------------------------------
+
+CONTROL 12
+ID interno: 3012
+Etiqueta: ID_3012
+Descripción WaterGEMS: IF 24h THEN PMP-1 dup On
+Condición ID 3108: Tiempo desde inicio = 24 h
+Acción ID 3209: PMP-1 · Pump Status = ON
+EPANET: CONVERTIDO
+Motivo: Condición temporal y estado de conexión convertidos directamente.
+Sintaxis: LINK PMP-1_2 OPEN AT TIME 24
+Elementos asociados:
+  - ACCION: ID=303 | Etiqueta=PMP-1 | Tipo=Bomba
+
+------------------------------------------------------------------------------------------------
+
+CONTROL 13
+ID interno: 3013
+Etiqueta: ID_3013
+Descripción WaterGEMS: Acción sin elemento
+Condición ID 3101: Hora reloj = 6:00 AM
+Acción ID 3210: Sin elemento
+EPANET: REVISAR / NO CONVERTIDO
+Motivo: La acción no tiene un elemento de red explícito asociado.
+Elementos asociados:
+  (sin ID explícito de elemento de red)
+
+------------------------------------------------------------------------------------------------
+
+CONTROL 14
+ID interno: 3014
+Etiqueta: ID_3014
+Descripción WaterGEMS: Referencias rotas
+Condición ID 7777: Condición no encontrada
+Acción ID 8888: Acción no encontrada
+EPANET: REVISAR / NO CONVERTIDO
+Motivo: Condición compuesta/no simple; requiere revisión para [RULES].
+Elementos asociados:
+  (sin ID explícito de elemento de red)
+
+------------------------------------------------------------------------------------------------
+
+CONTROL 15
+ID interno: 3015
+Etiqueta: ID_3015
+Descripción WaterGEMS: IF Sin condición vinculada THEN Sin acción vinculada
+Condición ID None: Sin condición vinculada
+Acción ID None: Sin acción vinculada
+EPANET: REVISAR / NO CONVERTIDO
+Motivo: Condición compuesta/no simple; requiere revisión para [RULES].
+Elementos asociados:
+  (sin ID explícito de elemento de red)
+
+------------------------------------------------------------------------------------------------
+

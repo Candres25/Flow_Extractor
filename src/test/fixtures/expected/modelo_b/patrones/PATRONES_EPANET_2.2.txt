@@ -1,0 +1,27 @@
+﻿; PATRONES EXTRAIDOS DE WATERGEMS PARA EPANET 2.2
+; Modelo: modelo_b.wtg.sqlite
+; Formato: ID del patron seguido de multiplicadores por periodo.
+; ADVERTENCIA: los patrones exportados no comparten un intervalo único; revise [TIMES] PATTERN TIMESTEP.
+; Los valores se construyen con el multiplicador inicial y los puntos temporales sin duplicar el cierre del ciclo.
+; La fecha absoluta WaterGEMS se conserva en CSV, no se aplica como fecha de inicio en EPANET.
+
+[PATTERNS]
+; No se encontraron series de multiplicadores convertibles.
+
+; PATRONES NO INCLUIDOS EN [PATTERNS] (REQUIEREN REVISION)
+; WaterGEMS ID 21 | Horario | Patrón de demanda/multiplicador
+; Motivo: EPANET 2.2 usa un único PATTERN TIMESTEP para todos los patrones; el archivo contiene intervalos diferentes. Se conserva la serie en CSV.
+; WaterGEMS ID 22 | Cada 2 h | Patrón de demanda/multiplicador
+; Motivo: EPANET 2.2 usa un único PATTERN TIMESTEP para todos los patrones; el archivo contiene intervalos diferentes. Se conserva la serie en CSV.
+; WaterGEMS ID 23 | Semanal | Patrón de demanda/multiplicador
+; Motivo: EPANET 2.2 usa un único PATTERN TIMESTEP para todos los patrones; el archivo contiene intervalos diferentes. Se conserva la serie en CSV.
+
+; MAPEO DE ID WATERGEMS -> ID EPANET
+; 21 | Horario -> Horario
+; 22 | Cada 2 h -> Cada_2_h
+; 23 | Semanal -> Semanal
+
+; ASOCIACIONES DE ELEMENTOS (consultar ASOCIACION_PATRONES_ELEMENTOS.csv para detalle)
+; Horario: CN-1 [ID 12; Demanda]
+; Cada_2_h: CN-1 [ID 12; Demanda unitaria]
+; Semanal: X-1 [ID 13; Demanda]

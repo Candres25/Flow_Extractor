@@ -1,0 +1,26 @@
+WaterGEMS Curve Extractor 1.0.0
+Archivo: modelo_a.wtg.sqlite
+Tamaño: 0.18 MB
+Curvas: 22
+Puntos: 116
+Asociaciones: 56
+Elementos únicos: 49
+Curvas exportadas a EPANET: 5
+
+Tablas detectadas:
+- ConventionalTank_Physical_DepthRatioVolumeRatioCurve
+- Custom_WearCurve
+- GpvHeadlossCurve_GpvHeadlossFlowCurve
+- IdahoPattern_PatternCurve
+- IdahoPattern_ValveRelativeClosureCurve
+- IdahoPumpDefinition_DischargeEfficiencyCurve
+- IdahoPumpDefinition_NPSHCurve
+- IdahoPumpDefinition_PumpCurve
+- Odd_LabelCurve
+- TimeSeries_DataTimeSeries
+
+Advertencias:
+- Se omitió Odd_LabelCurve: no se identificaron columnas X/Y de forma segura.
+- Las curvas asociadas a patrones se conservan en CSV; EPANET las representa mediante [PATTERNS], no como [CURVES].
+- Las curvas de tanques están almacenadas como relaciones de profundidad/volumen. No se convierten a VOLUME automáticamente porque requieren dimensiones, niveles y unidades del tanque.
+- Las series temporales se incluyen en el inventario como datos X/Y, pero no se asignan automáticamente a [CURVES].
