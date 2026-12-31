@@ -1,4 +1,4 @@
-# Flow Extractor V0.2
+# Flow Extractor 
 
 **General Public License v3.0.**
 
