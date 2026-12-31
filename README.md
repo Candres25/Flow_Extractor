@@ -10,7 +10,7 @@ El archivo se lee por bloques en modo de solo lectura, en este equipo. No se env
 
 1. Descarga el ZIP portátil desde **Releases** del repositorio una vez publicado.
 2. Descomprime todo el ZIP en una carpeta; no abras el ejecutable dentro del ZIP.
-3. Ejecuta `Flow Extractor V0.1.exe` y monta el archivo `.wtg.sqlite` de tu modelo.
+3. Ejecuta `Flow Extractor V0.2.exe` y monta el archivo `.wtg.sqlite` de tu modelo.
 4. Revisa los extractores y exporta sus resultados.
 
 El paquete no está firmado: Windows puede mostrar una advertencia de editor desconocido. Comprueba la procedencia antes de ejecutarlo.
@@ -32,7 +32,7 @@ Usa la dirección local que indica Vite. Para producir el portátil Windows x64:
 bun run package:windows
 ```
 
-El paquete se genera en `release/Flow Extractor V0.1-win32-x64/`. Requiere Internet durante la preparación para descargar Electron y el empaquetador; el usuario final no lo necesita. Comprime esa carpeta completa para distribuirla.
+El paquete se genera en `release/Flow Extractor V0.2-win32-x64/`. Requiere Internet durante la preparación para descargar Electron y el empaquetador; el usuario final no lo necesita. Comprime esa carpeta completa para distribuirla.
 
 ## Estructura
 

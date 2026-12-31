@@ -13,7 +13,7 @@ No subas `node_modules`, `dist`, `release`, cachés, archivos `.env`, credencial
 3. Descomprime el código fuente y sube su contenido, incluidas las carpetas ocultas `.github` y los archivos de configuración. GitHub Desktop permite hacerlo sin comandos.
 4. Usa la descripción: «Extractores locales de curvas, patrones y controles WaterGEMS para Windows. CAQJ. GPL v3».
 5. En **Actions**, comprueba que pasa «Comprobaciones».
-6. En **Releases**, crea una versión con etiqueta `v0.1.0`, título `Flow Extractor V0.1` y adjunta el ZIP portátil. GitHub ofrece también el código fuente de esa etiqueta.
+6. En **Releases**, crea una versión con etiqueta `v0.2.0`, título `Flow Extractor V0.2` y adjunta el ZIP portátil. GitHub ofrece también el código fuente de esa etiqueta.
 
 ## Distribución bajo GPL v3
 

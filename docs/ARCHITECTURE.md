@@ -4,6 +4,8 @@ La interfaz usa React, TypeScript, TanStack Start y Tailwind CSS. El mismo códi
 
 El archivo del modelo permanece local. `src/engine/worker.ts` ejecuta los extractores fuera del hilo de la interfaz; `src/engine/sqlite.ts` ofrece una VFS SQLite de solo lectura con lectura por bloques y caché acotada. No se carga el archivo completo en memoria ni se envía a un servicio externo.
 
+`src/engine/derived.ts` añade lo propio de la aplicación sobre esos resultados: nodos de cliente, válvulas de presión como controles y el bloque `[CONTROLS]` con ID de elemento. `CONTROLES_EPANET_2.2.txt` es el único archivo que difiere a propósito del programa Python; el port original sigue en `controls.ts` y se comprueba en las pruebas de paridad.
+
 `reference/python/` conserva las implementaciones aportadas como referencia. `src/test/parity.test.ts` compara las exportaciones y `src/test/session.test.ts` comprueba la sesión y el ZIP. Para regenerar los modelos sintéticos:
 
 ```sh
