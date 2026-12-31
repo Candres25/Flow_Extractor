@@ -255,6 +255,43 @@ CREATE TABLE CustomerNode_Demand_Data (DomainElementID INTEGER, Demand_DemandPat
     con.commit(); con.close()
 
 
+def build_c(path):
+    """Variante: patrones de válvulas de presión y de nodos de cliente."""
+    con = sqlite3.connect(path); c = con.cursor()
+    c.executescript(BASE + CONTROLS)
+    c.executescript("""
+CREATE TABLE IdahoPattern (SupportElementID INTEGER PRIMARY KEY, PatternCategory INTEGER, PatternFormat INTEGER, IdahoPattern_PatternStartTime REAL, IdahoPattern_PatternStartingMultiplier REAL);
+CREATE TABLE IdahoPattern_PatternCurve (ItemID INTEGER PRIMARY KEY, SupportElementID INTEGER REFERENCES HMISupportElement(SupportElementID), PatternCurve_TimeFromStart REAL, PatternCurve_Multiplier REAL);
+CREATE TABLE CustomerNode_Demand_Data (DomainElementID INTEGER, AlternativeID INTEGER, Demand_DemandPattern INTEGER REFERENCES HMISupportElement(SupportElementID));
+CREATE TABLE IdahoDemandNode_Demand_DemandCollection (ItemID INTEGER PRIMARY KEY, DomainElementID INTEGER, AlternativeID INTEGER, DemandCollection_DemandPattern INTEGER REFERENCES HMISupportElement(SupportElementID));
+CREATE TABLE PressureValve_Physical_Data (DomainElementID INTEGER, AlternativeID INTEGER, Physical_SettingPattern INTEGER REFERENCES HMISupportElement(SupportElementID));
+CREATE TABLE PressureValve_InitialSettings_Data (DomainElementID INTEGER, AlternativeID INTEGER, InitialSettings_PressureSetting REAL);
+""")
+    element(c, 11, "J-1", 55); element(c, 12, "CN-1", 73); element(c, 13, "CN-2", 73); element(c, 14, "PMP-1", 68)
+    for eid in (31, 32, 33): element(c, eid, f"PRV-{eid - 30}", 64)
+    c.execute("UPDATE HMIDomainElement SET IsDeleted=1 WHERE DomainElementID=33")
+    # 21: ciclo diario; 22: 3 h, sin repetición; 23: solo clientes; 24: clientes y nodos
+    for pid, label, cat, pts in ((21, "PRV noche", 7, ((21600, 1.2), (43200, 1.2), (79200, 0.8), (86400, 0.8))), (22, "PRV corta", 7, ((5400, 0.5), (10800, 1.5))),
+                                 (23, "Clientes", 0, ((3600, 1.1), (7200, 0.9))), (24, "Mixto", 0, ((3600, 1.3), (7200, 0.7)))):
+        support(c, pid, label, typ=900)
+        c.execute("INSERT INTO IdahoPattern VALUES (?,?,0,946684800.0,?)", (pid, cat, 0.8 if pid == 21 else 1.0))
+        for t, v in pts:
+            c.execute("INSERT INTO IdahoPattern_PatternCurve (SupportElementID,PatternCurve_TimeFromStart,PatternCurve_Multiplier) VALUES (?,?,?)", (pid, float(t), v))
+    c.executemany("INSERT INTO CustomerNode_Demand_Data VALUES (?,?,?)", ((12, 5, 23), (13, 5, 24)))
+    c.execute("INSERT INTO IdahoDemandNode_Demand_DemandCollection VALUES (1,11,5,24)")
+    c.executemany("INSERT INTO PressureValve_Physical_Data VALUES (?,?,?)", ((31, 5, 21), (31, 6, 22), (32, 5, 22), (33, 5, 21)))
+    c.execute("INSERT INTO PressureValve_InitialSettings_Data VALUES (31,5,350.0)")
+    support(c, 41, "LC-1", typ=920)
+    c.execute("INSERT INTO IdahoControl VALUES (41,'PMP-1 On','PMP-1 On',42,43,1,NULL)")
+    c.execute("INSERT INTO IdahoControlCondition VALUES (42,'Clock time = 6:00 AM','Clock time = 6:00 AM',0)")
+    c.execute("INSERT INTO IdahoControlCondition_ConditionType_SimpleConditionType VALUES (42,2,0)")
+    c.execute("INSERT INTO IdahoControlCondition_SimpleConditionType_ClockTimeType VALUES (42,21600.0)")
+    c.execute("INSERT INTO IdahoControlAction VALUES (43,'PMP-1 On','PMP-1 On',0)")
+    c.execute("INSERT INTO IdahoControlAction_ControlActionType_SimpleActionType VALUES (43,14,1)")
+    c.execute("INSERT INTO IdahoControlAction_PumpAttribute_ActionPumpStatusType VALUES (43,0)")
+    con.commit(); con.close()
+
+
 def golden(db, out):
     if out.exists(): shutil.rmtree(out)
     out.mkdir(parents=True)
@@ -290,7 +327,7 @@ def golden(db, out):
 
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
-    for name, builder in (("modelo_a.wtg.sqlite", build_a), ("modelo_b.wtg.sqlite", build_b)):
+    for name, builder in (("modelo_a.wtg.sqlite", build_a), ("modelo_b.wtg.sqlite", build_b), ("modelo_c.wtg.sqlite", build_c)):
         db = OUT / name
         if db.exists(): db.unlink()
         builder(db)
