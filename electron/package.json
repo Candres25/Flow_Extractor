@@ -1,7 +1,7 @@
 {
   "name": "flow-extractor",
-  "productName": "Flow Extractor V0.1",
-  "version": "0.1.0",
+  "productName": "Flow Extractor V0.2",
+  "version": "0.2.0",
   "description": "Curvas, patrones y controles de modelos WaterGEMS",
   "main": "main.cjs",
   "license": "GPL-3.0-only",

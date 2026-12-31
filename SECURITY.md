@@ -4,4 +4,4 @@ No publiques modelos privados ni archivos con información sensible en incidenci
 
 El propietario del repositorio debe activar **Settings → Code security → Private vulnerability reporting** al publicar. No se define un correo de contacto porque no se ha proporcionado uno.
 
-La versión V0.1 es inicial. Evita abrir archivos de origen desconocido y valida los resultados antes de emplearlos en decisiones de ingeniería. El portátil no está firmado.
+La versión V0.2 es preliminar. Evita abrir archivos de origen desconocido y valida los resultados antes de emplearlos en decisiones de ingeniería. El portátil no está firmado.

@@ -87,14 +87,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Flow Extractor V0.1" },
+      { title: "Flow Extractor V0.2" },
       {
         name: "description",
         content:
           "Extrae curvas, patrones y controles de modelos WaterGEMS y expórtalos a EPANET 2.2, CSV y JSON.",
       },
       { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Flow Extractor V0.1" },
+      { property: "og:title", content: "Flow Extractor V0.2" },
       {
         property: "og:description",
         content:

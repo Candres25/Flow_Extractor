@@ -3,4 +3,4 @@ export function BrandMark({ className }: { className?: string }) {
   return <img src="/logo.png" alt="" className={className} />;
 }
 
-export const APP_NAME = "Flow Extractor V0.1";
+export const APP_NAME = "Flow Extractor V0.2";

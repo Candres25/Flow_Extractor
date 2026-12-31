@@ -25,9 +25,9 @@ const DESCRIPTION =
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Flow Extractor V0.1 — Curvas, patrones y controles" },
+      { title: "Flow Extractor V0.2 — Curvas, patrones y controles" },
       { name: "description", content: DESCRIPTION },
-      { property: "og:title", content: "Flow Extractor V0.1" },
+      { property: "og:title", content: "Flow Extractor V0.2" },
       { property: "og:description", content: DESCRIPTION },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },

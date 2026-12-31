@@ -1,6 +1,6 @@
 # Avisos de terceros
 
-Flow Extractor V0.1 — Copyright (C) 2026 CAQJ.
+Flow Extractor V0.2 — Copyright (C) 2026 CAQJ.
 
 El código propio está bajo GPL-3.0-only. Esta declaración no cambia las licencias de las dependencias. `package.json` y `bun.lock` registran las dependencias directas y las versiones resueltas.
 

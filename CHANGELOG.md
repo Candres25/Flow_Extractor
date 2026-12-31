@@ -1,6 +1,6 @@
 # Historial de versiones
 
-## Sin publicar
+## 0.2.0 — Flow Extractor V0.2
 
 - Curvas: los patrones de válvulas de presión se convierten en `[CONTROLS]` (ajuste = multiplicador × ajuste base).
 - Curvas y patrones: sección aparte para los nodos de cliente, con su propio CSV.

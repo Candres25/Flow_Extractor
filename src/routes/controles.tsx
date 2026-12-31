@@ -20,9 +20,9 @@ export const Route = createFileRoute("/controles")({
   validateSearch: (search: Record<string, unknown>) => parseTab(search, TABS),
   head: () => ({
     meta: [
-      { title: "Controles — Flow Extractor V0.1" },
+      { title: "Controles — Flow Extractor V0.2" },
       { name: "description", content: DESCRIPTION },
-      { property: "og:title", content: "Controles — Flow Extractor V0.1" },
+      { property: "og:title", content: "Controles — Flow Extractor V0.2" },
       { property: "og:description", content: DESCRIPTION },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
